@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kavis</title>
+<link rel="icon" href="simge.svg"><link rel="stylesheet" href="stil.css"></head>
+<body>
+<header class="ust">
+  <h1>Kavis</h1>
+  <label class="ara"><span class="gizli">Ayar ya da çalgı ara</span><input id="ara" type="search" placeholder="Ayar ya da çalgı ara: yankı, piyano, hız…" autocomplete="off"></label>
+  <div class="hazir"><label for="hazir">Kayıtlı ayarım</label><select id="hazir"></select><button id="hazirKaydet" type="button">Bu ayarları kaydet</button><button id="hazirSil" type="button" hidden>Kayıtlıyı sil</button></div>
+  <label class="dil"><span class="gizli">Dil</span><select id="dil"><option value="en">English</option><option value="tr">Türkçe</option></select></label>
+</header>
+<main>
+  <section class="havalar" aria-labelledby="hb"><h2 id="hb">Hava</h2><div class="suzgec" id="etiketler" role="group" aria-label="Havaları süz"></div><div id="havalar" role="radiogroup" aria-label="Hava"></div></section>
+  <section class="orta">
+    <div class="sahne">
+      <div class="sahneUst"><h2 id="sahneAd">Müziğin çizgisi</h2><p id="sahneAlt">Çizgi yükseldikçe müzik güçlenir. Boş yere tıkla, nokta ekle. Noktayı sürükle.</p>
+        <label class="sure">Süre <input id="dk" type="number" min="0" max="10" inputmode="numeric" aria-label="Dakika"> dk <input id="sn" type="number" min="0" max="59" inputmode="numeric" aria-label="Saniye"> sn</label></div>
+      <div class="tuval"><canvas id="tuval" tabindex="0" role="application" aria-label="Müziğin çizgisi. Sol ve sağ oklarla nokta seç, yukarı ve aşağı oklarla yükselt ya da alçalt, Delete ile sil."></canvas><span id="ipucu" class="gizli" aria-live="polite"></span></div>
+      <div class="araclar"><div role="group" aria-label="Çizgi biçimi" id="bicimler"><span>Biçim</span></div><div role="group" aria-label="An işaretle" id="olayekle"><span>İşaretle</span></div><div id="aciklama" class="renkler"></div></div>
+    </div>
+    <div class="ayarlar"><div class="sekmeler" role="tablist" id="sekmeler" aria-label="Ayar grupları"></div><label class="yalniz"><input type="checkbox" id="yalniz"> Yalnız değiştirdiklerim</label><button id="sifirla" type="button">Havanın ayarlarına dön</button></div>
+    <div id="panel" role="tabpanel" tabindex="-1"></div>
+  </section>
+  <section class="sag" aria-labelledby="sb">
+    <div class="yap"><div class="yapSatir"><label for="adet">Kaç farklı müzik</label><div id="adet" class="adet" role="radiogroup" aria-label="Kaç farklı müzik"></div></div>
+      <button id="bestele" type="button" class="buyuk">Müzik yap</button><button id="sasirt" type="button">Ayarları karıştır</button>
+      <fieldset id="koru" disabled><legend>Seçili müzikten koru</legend><label><input type="checkbox" value="akor"> Akorlar</label><label><input type="checkbox" value="ezgi"> Ezgi</label><label><input type="checkbox" value="ritim"> Ritim</label><label><input type="checkbox" value="calgi"> Çalgılar</label></fieldset></div>
+    <div class="lUst"><h2 id="sb">Müziklerim</h2><button id="klasor" type="button">Klasörü aç</button></div>
+    <div class="suzgec" id="lSuz"><button type="button" data-s="hepsi" aria-pressed="true">Hepsi</button><button type="button" data-s="begeni" aria-pressed="false">Beğendiklerim</button><button type="button" data-s="hava" aria-pressed="false">Bu hava</button></div>
+    <div id="isler" aria-live="polite"></div><ul id="liste"></ul>
+  </section>
+</main>
+<footer class="calar"><button id="oynat" type="button" class="oynat" aria-label="Çal" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+  <div class="cAd"><strong id="cAd">Henüz müzik yok</strong><span id="cAlt">Bir hava seç, “Müzik yap”a bas</span></div>
+  <span id="cT">0:00</span><input id="cYer" type="range" min="0" max="1000" value="0" aria-label="Müzikte ilerle" disabled><span id="cS">0:00</span>
+  <button id="tekrar" type="button" aria-pressed="false">Tekrarla</button><label class="ses">Ses <input id="cSes" type="range" min="0" max="100" value="85"></label><audio id="audio" preload="auto"></audio></footer>
+<div id="bildirim" role="status"></div>
+<script src="uygulama.js"></script></body></html>

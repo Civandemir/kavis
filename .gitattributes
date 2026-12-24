@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ogg binary
+*.mp3 binary
+*.ico binary
+*.png binary
+*.gif binary
+docs/** linguist-documentation

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kavis: listen to music composed by code</title>
+<meta name="description" content="Fourteen pieces composed by Kavis, a free program that writes background music from a curve you draw.">
+<meta property="og:title" content="Kavis: draw a curve, get a soundtrack"><meta property="og:description" content="Free program that composes background music for videos. Rules and real instrument recordings, no AI model."><meta property="og:image" content="https://civandemir.github.io/kavis/img/main.png"><meta property="og:type" content="website">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Kavis</h1><nav><a href="https://github.com/Civandemir/kavis" data-t="kaynak">Source on GitHub</a><button id="dil" type="button" lang="tr">Türkçe</button></nav></header>
+<main>
+  <div class="giris"><p class="buyuk" data-t="baslik">Draw a curve. Kavis writes the music that follows it.</p>
+    <p data-t="alt">These 14 pieces are one take per mood, all from the same seed. Nobody picked the good ones. No AI model is involved: rules choose the notes, and recordings of real instruments play them.</p></div>
+  <section class="sahne" aria-labelledby="ad">
+    <div class="ust"><button id="oynat" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button><div><h2 id="ad"></h2><p id="bilgi"></p></div><output id="sure">0:00 / 0:45</output></div>
+    <canvas id="harita" aria-hidden="true"></canvas><input id="yer" type="range" min="0" max="45" step="0.1" value="0" aria-label="Seek">
+    <ul id="renkler"></ul>
+  </section>
+  <ol id="havalar"></ol>
+  <section class="indir"><a class="dugme" href="https://github.com/Civandemir/kavis/releases/latest/download/Kavis-Windows-x64.zip" data-t="indir">Download for Windows</a><p data-t="indirAlt">Free, no account, works offline. macOS and Linux run it from source.</p></section>
+</main>
+<audio id="ses" preload="none"></audio><script src="page.js"></script></body></html>

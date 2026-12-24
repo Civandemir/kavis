@@ -1,0 +1,7 @@
+The recordings in this folder are in the public domain (CC0 1.0): https://creativecommons.org/publicdomain/zero/1.0/
+You can use, change and share them for any purpose without credit.
+Sources, both by Versilian Studios and both CC0 1.0. The files here were trimmed and compressed to Ogg Vorbis.
+- VCSL (Versilian Community Sample Library): https://github.com/sgossner/VCSL
+- VSCO 2 Community Edition: https://github.com/sgossner/VSCO-2-CE
+
+Bu klasördeki kayıtlar kamu malıdır (CC0 1.0). Her amaçla kullanılabilir, değiştirilebilir ve dağıtılabilir; kaynak göstermek gerekmez.
