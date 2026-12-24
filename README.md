@@ -36,7 +36,7 @@ Content ID claims come from matching your audio against a registered recording. 
 
 You can get a usable piece by choosing a mood and pressing one button. Everything below is there for when you want more say.
 
-| | |
+| Control | What you get |
 |---|---|
 | 14 moods | Suspense, Mystery, Dark, Horror, Investigation, Sad, Calm, Hopeful, Nostalgia, Epic, Historical, Eastern, Science and space, Playful |
 | The curve | Draw the intensity over time. Where it climbs, instruments join, the rhythm gets busier and the playing gets stronger |
@@ -91,7 +91,7 @@ Kavis works offline. There is no account and it sends nothing anywhere; the wind
 - It doesn't do vocals, pop, hip hop or electronic dance music. The instruments are orchestral and acoustic, and so are the moods.
 - It won't write a piece "like" a certain song or composer.
 - Some takes are better than others. Ask for four versions at once and keep the one that fits.
-- Long pieces need memory: about 1 GB for one minute and 6 GB for ten.
+- Long pieces need memory while they are being made: about 1 GB for a one-minute piece and 6 GB for a ten-minute one.
 
 ## Questions
 
