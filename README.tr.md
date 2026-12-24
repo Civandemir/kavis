@@ -58,7 +58,7 @@ Müziği MP3, 24 bit WAV, ayrı ayrı kanallar (her görev bir dosya) ya da MIDI
 
 ### Windows
 
-1. [Kavis-Windows-x64.zip](https://github.com/Civandemir/kavis/releases/latest/download/Kavis-Windows-x64.zip) dosyasını indir ve istediğin yere çıkar.
+1. [Kavis-Windows-x64.zip](https://github.com/Civandemir/kavis/releases/latest/download/Kavis-Windows-x64.zip) dosyasını (185 MB) indir ve istediğin yere çıkar.
 2. `Kavis` klasörünü aç, `Kavis.exe`ye çift tıkla.
 
 Windows ilk açılışta büyük olasılıkla "Windows kişisel bilgisayarınızı korudu" diyecek, çünkü programın ücretli bir imza sertifikası yok. *Ek bilgi*, sonra *Yine de çalıştır* de. İndirilen bir programa güvenmek istemezsen aşağıdaki gibi kaynak koddan çalıştırabilirsin. Zip dosyasını, burada gördüğün koddan [GitHub'ın kendisi hazırlıyor](.github/workflows/release.yml).

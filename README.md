@@ -64,7 +64,7 @@ You can save as MP3, 24-bit WAV, separate stems (one file per role) or MIDI.
 
 ### Windows
 
-1. Download [Kavis-Windows-x64.zip](https://github.com/Civandemir/kavis/releases/latest/download/Kavis-Windows-x64.zip) and extract it anywhere.
+1. Download [Kavis-Windows-x64.zip](https://github.com/Civandemir/kavis/releases/latest/download/Kavis-Windows-x64.zip) (185 MB) and extract it anywhere.
 2. Open the `Kavis` folder and double-click `Kavis.exe`.
 
 Windows will probably say "Windows protected your PC" the first time, because the program isn't signed with a paid certificate. Choose *More info*, then *Run anyway*. If you would rather not trust a download, run it from source as below. The zip is [built by GitHub](.github/workflows/release.yml) from the code you see here.
